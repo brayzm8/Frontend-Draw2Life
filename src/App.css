@@ -1,38 +1,267 @@
-.App {
+/* App.css - Main application styles */
+
+.app-container {
+  min-height: 100vh;
+  background-color: #000000;
+  padding: 0;
+  margin: 0;
+}
+
+/* Header Styles */
+.header {
+  background-color: #1c1c1e;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  padding: 0.75rem 1rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid #2c2c2e;
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.header-title {
+  font-size: clamp(1rem, 4vw, 1.3rem);
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+  text-align: center;
+  flex: 1;
+}
+
+.header-spacer {
+  width: 60px;
+}
+
+/* Button Styles */
+.btn {
+  padding: 0.5rem 0.8rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  white-space: nowrap;
+}
+
+.btn-back {
+  background-color: transparent;
+  color: #00ccff;
+  border: 1px solid #00ccff;
+}
+
+.btn-back:hover {
+  background-color: #00ccff;
+  color: #000;
+}
+
+.btn-settings {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid #3c3c3e;
+}
+
+.btn-settings:hover {
+  background-color: #2c2c2e;
+  border-color: #00ccff;
+}
+
+.btn-primary {
+  padding: 0.875rem 1.5rem;
+  font-size: clamp(0.9rem, 2.5vw, 1rem);
+  background-color: #00ccff;
+  color: #000000;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  box-shadow: 0 4px 16px rgba(0, 204, 255, 0.4);
+  transition: all 0.2s ease;
+  min-width: 150px;
+  flex: 1 1 auto;
+  max-width: 300px;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 204, 255, 0.6);
+}
+
+/* Main Content */
+.main-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem 1.5rem;
+}
+
+/* Card Styles */
+.card {
+  background-color: #1c1c1e;
+  border-radius: 16px;
+  padding: clamp(1rem, 3vw, 2rem);
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  border: 1px solid #2c2c2e;
+}
+
+.card-title {
+  font-size: clamp(0.95rem, 3vw, 1.1rem);
+  font-weight: 600;
+  color: #ffffff;
+  margin-top: 0;
+  margin-bottom: 1.25rem;
+}
+
+/* Button Container */
+.button-container {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.button-wrapper {
+  position: relative;
+  flex: 1 1 auto;
+  max-width: 300px;
+}
+
+/* AddCar Styles */
+.addcar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.addcar-card {
+  background-color: #1c1c1e;
+  border-radius: 16px;
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  border: 1px solid #2c2c2e;
+}
+
+.addcar-title {
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 2rem;
+}
+
+.addcar-form-group {
+  margin-bottom: 2rem;
+}
+
+.addcar-label {
+  display: block;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.addcar-select {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  font-size: 1rem;
+  background-color: #2c2c2e;
+  color: #ffffff;
+  border: 2px solid #3c3c3e;
+  border-radius: 8px;
+  outline: none;
+  box-sizing: border-box;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.addcar-select:focus {
+  border-color: #00ccff;
+}
+
+.addcar-upload-area {
+  width: 100%;
+  padding: 2rem;
+  background-color: #2c2c2e;
+  border: 2px dashed #3c3c3e;
+  border-radius: 8px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: block;
+}
+
+.addcar-upload-area:hover {
+  border-color: #00ccff;
+  background-color: #1c1c1e;
+}
+
+.addcar-upload-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.addcar-upload-text {
+  color: #cccccc;
+  font-size: 1rem;
+  margin: 0 0 0.5rem 0;
+  display: block;
+}
+
+.addcar-upload-hint {
+  color: #666666;
+  font-size: 0.85rem;
+  margin: 0;
+  display: block;
+}
+
+.addcar-preview {
+  margin-top: 1.5rem;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.addcar-preview-image {
+  max-width: 100%;
+  max-height: 400px;
+  border-radius: 8px;
+  border: 2px solid #3c3c3e;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.addcar-submit-btn {
+  width: 100%;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  background-color: #00ccff;
+  color: #000000;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  box-shadow: 0 4px 16px rgba(0, 204, 255, 0.4);
+  transition: all 0.2s ease;
+  margin-top: 2rem;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.addcar-submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 204, 255, 0.6);
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.addcar-submit-btn:disabled {
+  background-color: #3c3c3e;
+  color: #666666;
+  cursor: not-allowed;
+  opacity: 0.5;
+  box-shadow: none;
+  transform: none;
 }

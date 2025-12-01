@@ -1,0 +1,49 @@
+/* SettingsPage.css */
+
+.settings-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.settings-menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.settings-menu-item {
+  background-color: #1c1c1e;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  border: 2px solid #2c2c2e;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.settings-menu-item:hover {
+  border-color: #00ccff;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 204, 255, 0.3);
+}
+
+.settings-menu-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.settings-menu-title {
+  color: #ffffff;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.settings-menu-description {
+  color: #cccccc;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
